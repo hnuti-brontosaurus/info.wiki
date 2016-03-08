@@ -4,6 +4,7 @@ Sesbírané podklady, poznámky a dokumenty, které nejsou přímo navázané na
 
 * [[Danovy poznámky z VH|poznamky-dan-vh]]
 * [[Ctiborovy poznámky|poznamky-ctibor]]
+* [[Poznámky ze schůzky 7.3.2016|schuzka-2016-03-07]]
 
 ## Ucelenější dokumenty
 
