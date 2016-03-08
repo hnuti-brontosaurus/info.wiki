@@ -1,5 +1,13 @@
 Sesbírané podklady, poznámky a dokumenty, které nejsou přímo navázané na konkrétní komponentu BISu.
 
+## Na wiki nepatří:
+
+* popisy současného stavu BIS
+* osobní údaje
+* hesla
+
+Věci co jsem nepatří, držme např. na google docs.
+
 ## Poznámky z příprav
 
 * [[Danovy poznámky z VH]]

@@ -1,6 +1,3 @@
-Projekt BIS 2.0 - Ctibor
-======================
-
 V současné době je BIS na půli cesty. Základní úkony správy HB a jeho článků v něm jdou provádět, nicméně určitě by šlo jít ještě dále a elektronizaci brontosaura posunout na nový level. BIS má potenciál hlavně ve střednědobém horizontu, ušetřit spoustu práce díky automatizaci činností.
 
 ## Úkony v BISu

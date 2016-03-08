@@ -1,6 +1,3 @@
-Schůzka 7.3.2016
-===============
-
 Ctibor a Dan
 
 Netříděné
