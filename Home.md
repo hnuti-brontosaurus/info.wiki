@@ -6,7 +6,7 @@ Sesbírané podklady, poznámky a dokumenty, které nejsou přímo navázané na
 * osobní údaje
 * hesla
 
-Věci co jsem nepatří, držme např. na google docs.
+Věci co jsem nepatří, držme na Pracantovi - Danově redmine - project management systému. Kdo chce přístup, pište Danovi. _Pro vývoj Briana a ostatních OS aplikací přístup potřeba není._
 
 ## Poznámky z příprav
 
