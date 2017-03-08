@@ -34,4 +34,6 @@ Dan zkusí získat kontakt na nějakou firmu, která zaměstnává a pronajímá
   * jaká technologie je použita;
 * Zjistit od Roberta co považuje za nutné v současném BISu opravit a kolik by to podle něj zabralo času
 
+To vše Ctibor sežene do 1 měsíce.
+
 
