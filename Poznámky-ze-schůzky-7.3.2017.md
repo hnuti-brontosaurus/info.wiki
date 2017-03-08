@@ -10,6 +10,8 @@ Schůzky se účastnili Ctibor, Cody, Dan, Dušan Renát
  
 Ctibor rozjede oslovení uvnitř HB s tím, že se stanoví termín dalšího setkání (do 1 měsíce)
 
+Dan zkusí získat kontakt na nějakou firmu, která zaměstnává a pronajímá programátory
+
 ## Přístupy k vývoji nového BISu
 
 * Využití systémů jiných organizací
