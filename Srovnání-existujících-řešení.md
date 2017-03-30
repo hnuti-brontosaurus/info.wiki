@@ -1,3 +1,5 @@
+TODO: Salesforce
+
 # Skeleton ESO
 
 Demo je dostupné na https://eso.skeleton.cz/
@@ -21,7 +23,7 @@ Demo je dostupné na https://eso.skeleton.cz/
 
 * Data jsou na serveru třetí strany
 * Závislost na dodavateli
-* Zvýšení nákladů
+* Zvýšení nákladů - ceník zde: https://eso.skeleton.cz/Public/Pricelist.aspx
 * Nemáme přímý vliv na podobu systému a kontrolu
 * Nemá evidenci dárců (možná by šlo vyřešit pomocí účetnictví + zvláštního typu členství)
 * Neeviduje všechny údaje o akcích
