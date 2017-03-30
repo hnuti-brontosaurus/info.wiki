@@ -1,10 +1,8 @@
-# Srovnání existujících řešení IS
-
-## Skeleton ESO
+# Skeleton ESO
 
 Demo je dostupné na https://eso.skeleton.cz/
 
-### Klady
+## Klady
 
 * Řešení na klíč
 * Podpora od výrobce
@@ -19,7 +17,7 @@ Demo je dostupné na https://eso.skeleton.cz/
 * Konfigurovatelné číselníky (typy akcí, druhy členství, atd.)
 * Funkce pro zasílání hromadných emailů členům ZČ přímo z IS
 
-### Zápory
+## Zápory
 
 * Data jsou na serveru třetí strany
 * Zvýšení nákladů
