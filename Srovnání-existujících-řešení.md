@@ -1,0 +1,34 @@
+# Srovnání existujících řešení IS
+
+## Skeleton ESO
+
+Demo je dostupné na https://eso.skeleton.cz/
+
+### Klady
+
+* Řešení na klíč
+* Podpora od výrobce
+* Dobré reference na výrobce (Skaut, ATOM)
+* Má modul účetnictví
+* Evidence majetku
+* Uživatelské rozhraní lepší než současný BIS
+* Modul pro šablony dokumentů
+* Umožňuje evidovat více údajů o členech než BIS
+* Evidence dokumentů (přihlášky, úč. doklady, cesťáky, prezenčky)
+* Rozlišení uživatelských rolí
+* Konfigurovatelné číselníky (typy akcí, druhy členství, atd.)
+* Funkce pro zasílání hromadných emailů členům ZČ přímo z IS
+
+### Zápory
+
+* Data jsou na serveru třetí strany
+* Zvýšení nákladů
+* Nemáme přímý vliv na podobu systému a kontrolu
+* Nemá evidenci dárců (možná by šlo vyřešit pomocí účetnictví + zvláštního typu členství)
+* Neeviduje všechny údaje o akcích
+* Není zřejmé, zda má nástroje propojení na propagaci (výstupy na weby apod.)
+* Chybí evidence lokalit
+* Neexistuje systém kvalifikací
+* Potřebujeme modul účetnictví? (platíme za něco, co nepotřebujeme)
+* Změna uživatelského rozhraní
+
