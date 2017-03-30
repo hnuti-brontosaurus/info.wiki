@@ -20,6 +20,7 @@ Demo je dostupné na https://eso.skeleton.cz/
 ## Zápory
 
 * Data jsou na serveru třetí strany
+* Závislost na dodavateli
 * Zvýšení nákladů
 * Nemáme přímý vliv na podobu systému a kontrolu
 * Nemá evidenci dárců (možná by šlo vyřešit pomocí účetnictví + zvláštního typu členství)
