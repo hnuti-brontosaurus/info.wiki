@@ -14,6 +14,7 @@ Věci co jsem nepatří, držme na Pracantovi - Danově redmine - project manage
 * [[Ctiborovy poznámky]]
 * [[Poznámky ze schůzky 7.3.2016]]
 * [[Poznámky ze schůzky 7.3.2017]]
+* [[Srovnání existujících řešení]]
 
 ## Ucelenější dokumenty
 
