@@ -29,4 +29,5 @@ Demo je dostupné na https://eso.skeleton.cz/
 * Neexistuje systém kvalifikací
 * Potřebujeme modul účetnictví? (platíme za něco, co nepotřebujeme)
 * Změna uživatelského rozhraní
+* Nutnost migrace dat
 
