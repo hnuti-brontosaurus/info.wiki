@@ -63,7 +63,7 @@
 ## Co se eviduje
 ## Funkce
 # Evidence darů
-# Co se eviduje
+## Co se eviduje
 * Výše daru
 * Datum daru
 * Propojení daru s osobou
