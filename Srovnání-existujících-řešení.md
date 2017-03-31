@@ -1,5 +1,6 @@
 # TODO: Salesforce
 # TODO: Skaut IS
+Viz testovací rozhraní na https://napoveda.skauting.cz/skautis/testovaci
 
 # Skeleton ESO
 
