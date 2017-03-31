@@ -2,7 +2,7 @@
 
 Modré šipky ukazují, že existence některého vztahu je nutně podmíněná vztahem jiným (např. kvalifikaci nemůže obdržet nečlen).
 
-# Evidence organizačních jednotek
+# Evidence organizačních jednotek (ZČ, RC , kluby)
 
 ## Co se eviduje?
 * Název
