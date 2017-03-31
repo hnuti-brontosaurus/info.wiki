@@ -20,6 +20,7 @@ Modré šipky ukazují, že existence některého vztahu je nutně podmíněná 
 * Upravovat typy členství
 * Pozastavit organizační jednotku (?)
 * Deaktivovat (smazat) organizační jednotku
+
 # Evidence osob
 ## Co se eviduje?
 * Titul, jméno, příjmení, rodné příjmení
@@ -39,6 +40,7 @@ Modré šipky ukazují, že existence některého vztahu je nutně podmíněná 
 * Smazání osoby (v podstatě jen v případě duplicit, mylných záznamů anebo skartace údajů)
 * Zobrazení údajů o osobě
 * Vyhledáván jednotlivých osob nebo skupin podle různých údajů (věk, účast na akcích, atd., včetně předpřipravených “šablon vyhledávání”)
+
 # Evidence akcí
 ## Co se eviduje
 * Název
@@ -75,12 +77,17 @@ Modré šipky ukazují, že existence některého vztahu je nutně podmíněná 
 * Vytvoření lokality
 * Úprava údajů o lokalitě
 * Smazání lokality
+
 # Evidence darů
 ## Co se eviduje
 * Výše daru
 * Datum daru
 * Propojení daru s osobou
 ## Funkce
+* Zobrazení daru
+* Úprava daru
+* Smazání daru
+
 # Evidence kvalifikací vzdělávání
 ## Co se eviduje
 * Typy kvalifikací (za kvalifikaci považuju i instruktora OHB, konzultanta apod.)
@@ -96,13 +103,15 @@ Modré šipky ukazují, že existence některého vztahu je nutně podmíněná 
 * Akce lze filtrovat podle různých kritérií
 * Lze vypsat různé údaje o akci
 * Pluginy pro redakční systémy
+
 # Evidence termínů
 ## Co se eviduje
 * Datum
 * Popis úkolu
 ## Funkce
 * Vypsání termínů na úvodní stránce
-# Další funkce (méně používané, nutné přepracovat)
+
+# Další funkce (méně používané, nutné přepracovat, neevidenční)
 * Importy z Excelu (akce, osoby)
 * Exporty do Excelu (akce, osoby)
 * Výpisy emailů
