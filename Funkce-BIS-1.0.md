@@ -64,9 +64,17 @@ Modré šipky ukazují, že existence některého vztahu je nutně podmíněná 
 * Smazání akce
 * Propojení osoby s akcí (aka účastník)
 * Vyhledávání akcí (podle názvu, datumu, pořadatele)
+
 # Evidence lokalit
 ## Co se eviduje
+* Název
+* Místo
+* Kraj
+* Patron
 ## Funkce
+* Vytvoření lokality
+* Úprava údajů o lokalitě
+* Smazání lokality
 # Evidence darů
 ## Co se eviduje
 * Výše daru
