@@ -1,4 +1,9 @@
 # Evidence organizačních jednotek
+
+![Vazby objektů](https://github.com/hnuti-brontosaurus/info/blob/master/img/vazby.png)
+
+Modré šipky ukazují, že existence některého vztahu je nutně podmíněná vztahem jiným (např. kvalifikaci nemůže obdržet nečlen).
+
 ## Co se eviduje?
 * Název
 * Adresa
