@@ -1,4 +1,4 @@
-![Vazby objektů](https://github.com/hnuti-brontosaurus/info/blob/master/img/vazby.png)
+![Vazby objektů](https://github.com/hnuti-brontosaurus/info/blob/master/img/vazby.svg)
 
 Modré šipky ukazují, že existence některého vztahu je nutně podmíněná vztahem jiným (např. kvalifikaci nemůže obdržet nečlen).
 
