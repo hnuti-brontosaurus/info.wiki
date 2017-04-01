@@ -10,15 +10,20 @@ Demo je dostupné na https://eso.skeleton.cz/
 
 ![Skeleton ESO Demo](https://github.com/hnuti-brontosaurus/info/raw/master/img/eso.jpg)
 
+## Co neumí
+* Lokality
+* Dary a dárci
+* Kvalifikace
+
 ## Klady
 
-* Stavěné přímo pro dobrovolnické organizace
+* Stavěné na míru nám podobným organizacím
 * Řešení na klíč
 * Podpora od výrobce
 * Dobré reference na výrobce (Skaut, ATOM)
 * Má modul účetnictví
 * Evidence majetku
-* Uživatelské rozhraní lepší než současný BIS
+* Uživatelské rozhraní pro desktop
 * Modul pro šablony dokumentů
 * Umožňuje evidovat více údajů o členech než BIS
 * Evidence dokumentů (přihlášky, úč. doklady, cesťáky, prezenčky)
@@ -31,13 +36,6 @@ Demo je dostupné na https://eso.skeleton.cz/
 * Data jsou na serveru třetí strany
 * Závislost na dodavateli
 * Zvýšení nákladů - ceník zde: https://eso.skeleton.cz/Public/Pricelist.aspx
-* Nemáme přímý vliv na podobu systému a kontrolu
-* Nemá evidenci dárců (možná by šlo vyřešit pomocí účetnictví + zvláštního typu členství)
-* Neeviduje všechny údaje o akcích
+* Neeviduje všechny údaje o akcích, co potřebujeme
 * Není zřejmé, zda má nástroje propojení na propagaci (výstupy na weby apod.)
-* Chybí evidence lokalit
-* Neexistuje systém kvalifikací
-* Potřebujeme modul účetnictví? (platíme za něco, co nepotřebujeme)
-* Změna uživatelského rozhraní
-* Nutnost migrace dat
-
+* Nepodporuje mobilní zařízení
