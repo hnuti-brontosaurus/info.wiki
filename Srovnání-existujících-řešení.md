@@ -2,6 +2,8 @@
 # TODO: Skaut IS
 Viz testovací rozhraní na https://napoveda.skauting.cz/skautis/testovaci
 
+![Skeleton ESO Demo](https://github.com/hnuti-brontosaurus/info/raw/master/img/skautis.jpg)
+
 # Skeleton ESO
 
 Demo je dostupné na https://eso.skeleton.cz/
