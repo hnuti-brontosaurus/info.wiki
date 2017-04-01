@@ -98,11 +98,6 @@ Modré šipky ukazují, že existence některého vztahu je nutně podmíněná 
 * Udělení kvalifikace osobě
 * Vypršení kvalifikace osobě
 * Odebrání kvalifikace osobě
-# Export údajů (web)
-## Funkce
-* Akce lze filtrovat podle různých kritérií
-* Lze vypsat různé údaje o akci
-* Pluginy pro redakční systémy
 
 # Evidence termínů
 ## Co se eviduje
@@ -111,7 +106,8 @@ Modré šipky ukazují, že existence některého vztahu je nutně podmíněná 
 ## Funkce
 * Vypsání termínů na úvodní stránce
 
-# Další funkce (méně používané, nutné přepracovat, neevidenční)
+# Neevidenční funkce (práce s daty v BISu)
+* Export dat na web + pluginy pro redakční systémy
 * Importy z Excelu (akce, osoby)
 * Exporty do Excelu (akce, osoby)
 * Výpisy emailů
