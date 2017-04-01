@@ -6,8 +6,11 @@ Viz testovací rozhraní na https://napoveda.skauting.cz/skautis/testovaci
 
 Demo je dostupné na https://eso.skeleton.cz/
 
+![Skeleton ESO Demo](https://github.com/hnuti-brontosaurus/info/raw/master/img/eso.jpg)
+
 ## Klady
 
+* Stavěné přímo pro dobrovolnické organizace
 * Řešení na klíč
 * Podpora od výrobce
 * Dobré reference na výrobce (Skaut, ATOM)
