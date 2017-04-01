@@ -1,5 +1,5 @@
 # Příprava
-* [Důvody pro vznik nové verze BISu (co je špatně?)]
+* [[Důvody pro vznik nové verze BISu (co je špatně?)|duvody-vzniku]]
 * Průzkum současného technického stavu
 * Popsat stávající funkcionalitu BIS
 
