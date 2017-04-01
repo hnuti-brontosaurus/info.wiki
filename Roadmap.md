@@ -1,7 +1,7 @@
 # Příprava
 * [[Důvody pro vznik nové verze BISu (co je špatně?)|duvody-vzniku]]
-* Průzkum současného technického stavu
-* Popsat stávající funkcionalitu BIS
+* [[Průzkum současného technického stavu|tech-specs-1.0]]
+* [[Popsat stávající funkcionalitu BIS|Funkce-BIS-1.0]]
 
 # Design
 * Popsat požadovanou funkcionalitu
