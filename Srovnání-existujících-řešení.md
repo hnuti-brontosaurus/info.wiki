@@ -1,6 +1,24 @@
 # TODO: Salesforce
-# TODO: Skaut IS
+# Skaut IS
 Viz testovací rozhraní na https://napoveda.skauting.cz/skautis/testovaci
+
+Nápověda je k dispozici na https://napoveda.skaut.cz/skautis/informacni-system
+
+## Co neumí
+
+Lokality (?)
+
+## Klady
+
+* uživatelské rozhraní
+* velké množství funkcí
+* počítá s přístupem každý člověk = 1 uživatel, který si spravuje svůj profil, eskalace práv
+* modul na dotace
+* registrace na akce
+* podpora komunikace mezi členy prostřednictvím interních zpráv
+* systém pro zadávání úkolů
+* propojení s Google Apps
+* a "tisíce" dalších funkcí
 
 ![Skeleton ESO Demo](https://github.com/hnuti-brontosaurus/info/raw/master/img/skautis.jpg)
 
