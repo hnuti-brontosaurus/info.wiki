@@ -22,6 +22,9 @@ Lokality (?)
 
 ![Skeleton ESO Demo](https://github.com/hnuti-brontosaurus/info/raw/master/img/skautis.jpg)
 
+## Zápory
+* Skauti zaplatili za vývoj cenu v řádu statisíců
+
 # Skeleton ESO
 
 Demo je dostupné na https://eso.skeleton.cz/
